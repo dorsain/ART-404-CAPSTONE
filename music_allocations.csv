@@ -1,0 +1,97 @@
+Date,Country / region,Music description,Estimated listening minutes,Virtual visit hours (1 min = 1 hour),Basis
+21 Sep 2026,Brazil,"Brazilian funk, USA rap",32.0,32.0,Simulated equal allocation across both commutes
+21 Sep 2026,USA,"Brazilian funk, USA rap",32.0,32.0,Simulated equal allocation across both commutes
+22 Sep 2026,China,"Chinese pop, Japanese J-pop",34.0,34.0,Simulated equal allocation across both commutes
+22 Sep 2026,Japan,"Chinese pop, Japanese J-pop",34.0,34.0,Simulated equal allocation across both commutes
+23 Sep 2026,South Africa,"South African house, Nigerian Afrobeats",47.0,47.0,Simulated equal allocation across both commutes
+23 Sep 2026,Nigeria,"South African house, Nigerian Afrobeats",47.0,47.0,Simulated equal allocation across both commutes
+24 Sep 2026,USA,"USA R&B, French R&B",41.0,41.0,Simulated equal allocation across both commutes
+24 Sep 2026,France,"USA R&B, French R&B",41.0,41.0,Simulated equal allocation across both commutes
+28 Sep 2026,USA,"RAP, South African songs",34.0,34.0,Simulated equal allocation across both commutes
+28 Sep 2026,South Africa,"RAP, South African songs",34.0,34.0,Simulated equal allocation across both commutes
+29 Sep 2026,USA,"RAP, South African songs",57.0,57.0,Simulated equal allocation across both commutes
+29 Sep 2026,South Africa,"RAP, South African songs",57.0,57.0,Simulated equal allocation across both commutes
+30 Sep 2026,France,"French pop, Haitian kompa",30.0,30.0,Simulated equal allocation across both commutes
+30 Sep 2026,Haiti,"French pop, Haitian kompa",30.0,30.0,Simulated equal allocation across both commutes
+1 Oct 2026,Japan,"Japanese city pop, USA R&B",32.0,32.0,Simulated equal allocation across both commutes
+1 Oct 2026,USA,"Japanese city pop, USA R&B",32.0,32.0,Simulated equal allocation across both commutes
+5 Oct 2026,DR Congo,"Congolese rumba, French rap",47.0,47.0,Simulated equal allocation across both commutes
+5 Oct 2026,USA,"Congolese rumba, French rap",47.0,47.0,Simulated equal allocation across both commutes
+6 Oct 2026,Dominican Republic,"Dominican dembow, Jamaican dancehall",49.0,49.0,Simulated equal allocation across both commutes
+6 Oct 2026,Jamaica,"Dominican dembow, Jamaican dancehall",49.0,49.0,Simulated equal allocation across both commutes
+7 Oct 2026,Brazil,"Brazilian funk, USA rap",32.0,32.0,Simulated equal allocation across both commutes
+7 Oct 2026,USA,"Brazilian funk, USA rap",32.0,32.0,Simulated equal allocation across both commutes
+8 Oct 2026,China,"Chinese pop, Japanese J-pop",34.0,34.0,Simulated equal allocation across both commutes
+8 Oct 2026,Japan,"Chinese pop, Japanese J-pop",34.0,34.0,Simulated equal allocation across both commutes
+12 Oct 2026,South Africa,"South African house, Nigerian Afrobeats",47.0,47.0,Simulated equal allocation across both commutes
+12 Oct 2026,Nigeria,"South African house, Nigerian Afrobeats",47.0,47.0,Simulated equal allocation across both commutes
+13 Oct 2026,USA,"USA R&B, French R&B",41.0,41.0,Simulated equal allocation across both commutes
+13 Oct 2026,France,"USA R&B, French R&B",41.0,41.0,Simulated equal allocation across both commutes
+14 Oct 2026,Jamaica,"Jamaican reggae, Brazilian pop",41.0,41.0,Simulated equal allocation across both commutes
+14 Oct 2026,Brazil,"Jamaican reggae, Brazilian pop",41.0,41.0,Simulated equal allocation across both commutes
+15 Oct 2026,Other / unspecified,"DR bachata, Haitian rabòday",35.0,35.0,Simulated equal allocation across both commutes
+15 Oct 2026,Haiti,"DR bachata, Haitian rabòday",35.0,35.0,Simulated equal allocation across both commutes
+19 Oct 2026,Japan,"Japanese city pop, USA R&B",31.0,31.0,Simulated equal allocation across both commutes
+19 Oct 2026,USA,"Japanese city pop, USA R&B",31.0,31.0,Simulated equal allocation across both commutes
+20 Oct 2026,Nigeria,"Nigerian Afrobeats, South African amapiano",41.0,41.0,Simulated equal allocation across both commutes
+20 Oct 2026,South Africa,"Nigerian Afrobeats, South African amapiano",41.0,41.0,Simulated equal allocation across both commutes
+21 Oct 2026,DR Congo,"Congolese rumba, French rap",32.0,32.0,Simulated equal allocation across both commutes
+21 Oct 2026,USA,"Congolese rumba, French rap",32.0,32.0,Simulated equal allocation across both commutes
+22 Oct 2026,Dominican Republic,"Dominican dembow, Jamaican dancehall",32.0,32.0,Simulated equal allocation across both commutes
+22 Oct 2026,Jamaica,"Dominican dembow, Jamaican dancehall",32.0,32.0,Simulated equal allocation across both commutes
+26 Oct 2026,China,"Chinese pop, Japanese J-pop",33.0,33.0,Simulated equal allocation across both commutes
+26 Oct 2026,Japan,"Chinese pop, Japanese J-pop",33.0,33.0,Simulated equal allocation across both commutes
+27 Oct 2026,Haiti,"Haitian konpa, Caribbean soca",34.0,34.0,Simulated equal allocation across both commutes
+27 Oct 2026,Caribbean (regional),"Haitian konpa, Caribbean soca",34.0,34.0,Simulated equal allocation across both commutes
+28 Oct 2026,South Africa,"South African house, Nigerian Afrobeats",28.0,28.0,Simulated equal allocation across both commutes
+28 Oct 2026,Nigeria,"South African house, Nigerian Afrobeats",28.0,28.0,Simulated equal allocation across both commutes
+29 Oct 2026,USA,"USA R&B, French R&B",40.0,40.0,Simulated equal allocation across both commutes
+29 Oct 2026,France,"USA R&B, French R&B",40.0,40.0,Simulated equal allocation across both commutes
+2 Nov 2026,Other / unspecified,"DR bachata, Haitian rabòday",30.0,30.0,Simulated equal allocation across both commutes
+2 Nov 2026,Haiti,"DR bachata, Haitian rabòday",30.0,30.0,Simulated equal allocation across both commutes
+3 Nov 2026,France,"French pop, Haitian kompa",32.0,32.0,Simulated equal allocation across both commutes
+3 Nov 2026,Haiti,"French pop, Haitian kompa",32.0,32.0,Simulated equal allocation across both commutes
+4 Nov 2026,Japan,"Japanese city pop, USA R&B",40.0,40.0,Simulated equal allocation across both commutes
+4 Nov 2026,USA,"Japanese city pop, USA R&B",40.0,40.0,Simulated equal allocation across both commutes
+5 Nov 2026,Nigeria,"Nigerian Afrobeats, South African amapiano",38.0,38.0,Simulated equal allocation across both commutes
+5 Nov 2026,South Africa,"Nigerian Afrobeats, South African amapiano",38.0,38.0,Simulated equal allocation across both commutes
+9 Nov 2026,Dominican Republic,"Dominican dembow, Jamaican dancehall",31.0,31.0,Simulated equal allocation across both commutes
+9 Nov 2026,Jamaica,"Dominican dembow, Jamaican dancehall",31.0,31.0,Simulated equal allocation across both commutes
+10 Nov 2026,Brazil,"Brazilian funk, USA rap",32.0,32.0,Simulated equal allocation across both commutes
+10 Nov 2026,USA,"Brazilian funk, USA rap",32.0,32.0,Simulated equal allocation across both commutes
+11 Nov 2026,China,"Chinese pop, Japanese J-pop",43.0,43.0,Simulated equal allocation across both commutes
+11 Nov 2026,Japan,"Chinese pop, Japanese J-pop",43.0,43.0,Simulated equal allocation across both commutes
+12 Nov 2026,Haiti,"Haitian konpa, Caribbean soca",44.0,44.0,Simulated equal allocation across both commutes
+12 Nov 2026,Caribbean (regional),"Haitian konpa, Caribbean soca",44.0,44.0,Simulated equal allocation across both commutes
+16 Nov 2026,USA,"USA R&B, French R&B",48.0,48.0,Simulated equal allocation across both commutes
+16 Nov 2026,France,"USA R&B, French R&B",48.0,48.0,Simulated equal allocation across both commutes
+17 Nov 2026,Jamaica,"Jamaican reggae, Brazilian pop",36.0,36.0,Simulated equal allocation across both commutes
+17 Nov 2026,Brazil,"Jamaican reggae, Brazilian pop",36.0,36.0,Simulated equal allocation across both commutes
+18 Nov 2026,Other / unspecified,"DR bachata, Haitian rabòday",46.0,46.0,Simulated equal allocation across both commutes
+18 Nov 2026,Haiti,"DR bachata, Haitian rabòday",46.0,46.0,Simulated equal allocation across both commutes
+19 Nov 2026,France,"French pop, Haitian kompa",34.0,34.0,Simulated equal allocation across both commutes
+19 Nov 2026,Haiti,"French pop, Haitian kompa",34.0,34.0,Simulated equal allocation across both commutes
+23 Nov 2026,Nigeria,"Nigerian Afrobeats, South African amapiano",41.0,41.0,Simulated equal allocation across both commutes
+23 Nov 2026,South Africa,"Nigerian Afrobeats, South African amapiano",41.0,41.0,Simulated equal allocation across both commutes
+24 Nov 2026,DR Congo,"Congolese rumba, French rap",31.0,31.0,Simulated equal allocation across both commutes
+24 Nov 2026,USA,"Congolese rumba, French rap",31.0,31.0,Simulated equal allocation across both commutes
+25 Nov 2026,Dominican Republic,"Dominican dembow, Jamaican dancehall",33.0,33.0,Simulated equal allocation across both commutes
+25 Nov 2026,Jamaica,"Dominican dembow, Jamaican dancehall",33.0,33.0,Simulated equal allocation across both commutes
+26 Nov 2026,Brazil,"Brazilian funk, USA rap",27.0,27.0,Simulated equal allocation across both commutes
+26 Nov 2026,USA,"Brazilian funk, USA rap",27.0,27.0,Simulated equal allocation across both commutes
+30 Nov 2026,Haiti,"Haitian konpa, Caribbean soca",48.0,48.0,Simulated equal allocation across both commutes
+30 Nov 2026,Caribbean (regional),"Haitian konpa, Caribbean soca",48.0,48.0,Simulated equal allocation across both commutes
+1 Dec 2026,South Africa,"South African house, Nigerian Afrobeats",49.0,49.0,Simulated equal allocation across both commutes
+1 Dec 2026,Nigeria,"South African house, Nigerian Afrobeats",49.0,49.0,Simulated equal allocation across both commutes
+2 Dec 2026,USA,"USA R&B, French R&B",35.0,35.0,Simulated equal allocation across both commutes
+2 Dec 2026,France,"USA R&B, French R&B",35.0,35.0,Simulated equal allocation across both commutes
+3 Dec 2026,Jamaica,"Jamaican reggae, Brazilian pop",29.0,29.0,Simulated equal allocation across both commutes
+3 Dec 2026,Brazil,"Jamaican reggae, Brazilian pop",29.0,29.0,Simulated equal allocation across both commutes
+7 Dec 2026,France,"French pop, Haitian kompa",45.0,45.0,Simulated equal allocation across both commutes
+7 Dec 2026,Haiti,"French pop, Haitian kompa",45.0,45.0,Simulated equal allocation across both commutes
+8 Dec 2026,Japan,"Japanese city pop, USA R&B",36.0,36.0,Simulated equal allocation across both commutes
+8 Dec 2026,USA,"Japanese city pop, USA R&B",36.0,36.0,Simulated equal allocation across both commutes
+9 Dec 2026,Nigeria,"Nigerian Afrobeats, South African amapiano",30.0,30.0,Simulated equal allocation across both commutes
+9 Dec 2026,South Africa,"Nigerian Afrobeats, South African amapiano",30.0,30.0,Simulated equal allocation across both commutes
+10 Dec 2026,DR Congo,"Congolese rumba, French rap",47.0,47.0,Simulated equal allocation across both commutes
+10 Dec 2026,USA,"Congolese rumba, French rap",47.0,47.0,Simulated equal allocation across both commutes
