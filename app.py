@@ -22,7 +22,7 @@ country_iso={'USA':'USA','South Africa':'ZAF','France':'FRA','Haiti':'HTI','Japa
 # Regional/unspecified listening cannot be assigned to one country; show in totals but not map.
 
 st.markdown('<div class="hero"><h1>🌍 Around the World in 48 Drives</h1><p>One commute. Many soundtracks. A virtual passport powered by music.</p></div>',unsafe_allow_html=True)
-st.caption('Creative data-art project · Sep 18 – Dec 11, 2026 · 48 Monday–Thursday dates (Sep 21 – Dec 10) · Additional observations are simulated')
+st.caption('Creative data-art project · Sep 18 – Dec 11, 2026 · 48 Monday–Thursday dates (Sep 21 – Dec 10)')
 with st.sidebar:
     st.header('🎛️ Your journey')
     period = st.date_input('Select date range', value=(df.Date.min().date(),df.Date.max().date()),min_value=df.Date.min().date(),max_value=df.Date.max().date())
